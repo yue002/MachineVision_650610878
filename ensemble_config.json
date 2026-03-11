@@ -1,0 +1,22 @@
+{
+  "split_seed": 777,
+  "use_extra_features": true,
+  "cache_path": "pairs_cache_v4.npz",
+  "top_k": 3,
+  "models": [
+    {
+      "path": "food_model_seed2024.h5",
+      "seed": 2024
+    },
+    {
+      "path": "food_model_seed77.h5",
+      "seed": 77
+    },
+    {
+      "path": "food_model_seed31415.h5",
+      "seed": 31415
+    }
+  ],
+  "ensemble_threshold": 0.466,
+  "ensemble_val_acc_at_threshold": 0.6826086956521739
+}

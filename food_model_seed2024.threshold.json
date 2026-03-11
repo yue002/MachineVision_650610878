@@ -1,0 +1,16 @@
+{
+  "model_path": "food_model_seed2024.h5",
+  "best_threshold": 0.57,
+  "val_acc_at_threshold": 0.6652173913043479,
+  "best_val_auc": 0.6697920560836792,
+  "best_val_acc": 0.6391304135322571,
+  "seed": 2024,
+  "split_seed": 777,
+  "val_split": 0.15,
+  "epochs": 180,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "feature_dim": 30,
+  "use_extra_features": true,
+  "cache_path": "pairs_cache_v4.npz"
+}
